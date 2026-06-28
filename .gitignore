@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local / IDE
+.cursor/
+.env
+.env.*
+
+# SQLite (default path and WAL sidecars)
+*.db
+*.db-wal
+*.db-shm
+
+# Crawl output: database, logs, exports
+data/
